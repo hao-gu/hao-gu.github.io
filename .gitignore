@@ -1,0 +1,5 @@
+/memorabilia/low-rank-photos/
+/assets/*
+!/assets/DSC06262.jpg
+/build-ranks.py
+/update-feed.ps1

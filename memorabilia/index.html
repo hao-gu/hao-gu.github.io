@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfaf6">
+  <title>Memorabilia · Hao Gu</title>
+  <meta name="description" content="Hao Gu’s personal website. Writing, projects, and memorabilia.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hao Gu - Writings" href="../feed.xml">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <aside>
+    <a href="../" class="brand">Hao Gu<br><span lang="zh">古昊</span></a>
+    <nav aria-label="Table of contents">
+      <a href="../projects/">Projects</a>
+      <a href="../writings/">Writings</a>
+      <a href="../memorabilia/" aria-current="page">Memorabilia</a>
+    </nav>
+  </aside>
+  <main class="memorabilia" id="content">
+    <h1>Memorabilia</h1>
+    <div class="gallery">
+
+      <!-- <button class="photo" data-file="../assets/IMG_6913.JPG" data-title="With 爷爷"><img loading="lazy" src="../assets/IMG_6913.JPG" alt="Yeye"><span class="caption">With <span lang="zh">爷爷</span></span></button> -->
+
+      <button class="photo" id="low-rank" data-title="Visualization of low-rank approximation">
+        <canvas width="740" height="480" aria-label="Visualization of low-rank approximation"></canvas>
+        <span class="caption">Low-rank approximation (click me!) <span id="preview-rank"></span></span>
+      </button>
+    </div>
+    <!-- <div class="local"><button id="open">Preview a file</button>
+    <input hidden type="file" id="file" accept="image/*,video/*,.splat,.ply"></div> -->
+    <dialog aria-labelledby="viewer-title">
+      <header><h2 id="viewer-title"></h2><button id="close" aria-label="Close viewer" autofocus>Close</button></header>
+      <div id="stage"></div><div id="options"></div>
+    </dialog>
+    <script type="module" src="../viewer.js"></script>
+  </main>
+</body>
+</html>

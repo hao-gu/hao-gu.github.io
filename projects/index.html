@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfaf6">
+  <title>Projects · Hao Gu</title>
+  <meta name="description" content="Hao Gu’s personal website. Writing, projects, and memorabilia.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="Hao Gu - Writings" href="../feed.xml">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <aside>
+    <a href="../" class="brand">Hao Gu<br><span lang="zh">古昊</span></a>
+    <nav aria-label="Table of contents">
+      <a href="../projects/" aria-current="page">Projects</a>
+      <a href="../writings/">Writings</a>
+      <a href="../memorabilia/">Memorabilia</a>
+    </nav>
+  </aside>
+  <main class="projects" id="content">
+    <h1>Projects</h1>
+    <div class="project">
+      <button class="preview" data-file="images/HAP.png" data-title="Process"><img loading="lazy" src="images/HAP.png" alt="Process"><span class="copy"><span class="item-name">Discovering circuits in GPT2</span><span class="summary">Speeding up automatic circuit discovery for large language models.</span></span></button>
+      <a class="resource" href="https://openreview.net/pdf?id=hhD5MjHtLi" target="_blank" rel="noopener noreferrer">Paper</a>
+    </div>
+    <div class="project">
+      <button class="preview" data-file="images/DET.png" data-title="Wearable robotics"><img loading="lazy" src="images/DET.png" alt="Wearable robotics"><span class="copy"><span class="item-name">Wearable robotics</span><span class="summary">Low-voltage dielectric elastomer actuators.</span></span></button>
+      <a class="resource" href="https://isef.net/project/mats034-chemically-modifying-silicone-for-soft-transducers" target="_blank" rel="noopener noreferrer">Project page</a>
+    </div>
+    <div class="project">
+      <button class="preview" data-file="images/Mworm.png" data-title="robot worm pdf"><img loading="lazy" src="images/Mworm.png" alt="robot worm"><span class="copy"><span class="item-name">Robot worm</span><span class="summary">A 15-mm pneumatic soft robot for search and rescue.</span></span></button>
+      <a class="resource" href="pdfs/robot-worm.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
+    </div>
+    
+    <dialog aria-labelledby="viewer-title">
+      <header><h2 id="viewer-title"></h2><button id="close" aria-label="Close viewer" autofocus>Close</button></header>
+      <div id="stage"></div><div id="options"></div>
+    </dialog>
+    <script type="module" src="../viewer.js"></script>
+  </main>
+</body>
+</html>
